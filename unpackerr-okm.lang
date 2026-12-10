@@ -1,0 +1,181 @@
+[en-us]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr runs as a daemon on your download host or seedbox. It checks for completed downloads and extracts them so Lidarr, Radarr, Readarr, and Sonarr may import them. If your problem is rar files getting stuck in your activity queue, then this is your solution."
+release_note = "Bundles unpackerr v0.14.5 packed from source"
+important = "Runs as application user unpackerr-okm"
+
+[de-de]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr läuft als Daemon auf Ihrem Download-Host oder Ihrer Seedbox. Es sucht nach abgeschlossenen Downloads und entpackt sie, damit Lidarr, Radarr, Readarr und Sonarr sie importieren können. Wenn RAR-Dateien in Ihrer Aktivitätswarteschlange hängen bleiben, ist dies die Lösung."
+release_note = "Enthält unpackerr v0.14.5, aus dem Quellcode paketiert"
+important = "Läuft als Anwendungsbenutzer unpackerr-okm"
+
+[es-es]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr se ejecuta como un demonio en tu servidor de descargas o seedbox. Comprueba las descargas completadas y las extrae para que Lidarr, Radarr, Readarr y Sonarr puedan importarlas. Si tu problema es que los archivos RAR se quedan atascados en tu cola de actividad, esta es tu solución."
+release_note = "Incluye unpackerr v0.14.5 empaquetado desde el código fuente"
+important = "Se ejecuta como el usuario de aplicación unpackerr-okm"
+
+[fr-fr]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr s'exécute en tant que démon sur votre hôte de téléchargement ou seedbox. Il vérifie les téléchargements terminés et les extrait afin que Lidarr, Radarr, Readarr et Sonarr puissent les importer. Si votre problème concerne des fichiers RAR bloqués dans votre file d'activité, voici votre solution."
+release_note = "Intègre unpackerr v0.14.5 compilé depuis les sources"
+important = "S'exécute sous l'utilisateur d'application unpackerr-okm"
+
+[hu-hu]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Az Unpackerr démonként fut a letöltési kiszolgálón vagy seedboxon. Ellenőrzi a befejezett letöltéseket és kicsomagolja azokat, hogy a Lidarr, Radarr, Readarr és Sonarr importálhassa őket. Ha a tevékenységi sorban elakadó RAR-fájlok okoznak gondot, ez a megoldás."
+release_note = "Tartalmazza a forráskódból csomagolt unpackerr v0.14.5 verziót"
+important = "Az unpackerr alkalmazásfelhasználóként fut"
+
+[it-it]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr viene eseguito come demone sul tuo host di download o seedbox. Controlla i download completati e li estrae in modo che Lidarr, Radarr, Readarr e Sonarr possano importarli. Se il tuo problema sono i file RAR bloccati nella coda attività, questa è la soluzione."
+release_note = "Include unpackerr v0.14.5 pacchettizzato dal codice sorgente"
+important = "Viene eseguito come utente applicazione unpackerr-okm"
+
+[ja-jp]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerrはダウンロードホストまたはシードボックス上でデーモンとして動作します。完了したダウンロードを確認して展開し、Lidarr、Radarr、Readarr、Sonarrがインポートできるようにします。アクティビティキューでRARファイルが止まってしまう問題の解決策です。"
+release_note = "ソースからパッケージ化された unpackerr v0.14.5 を同梱"
+important = "アプリケーションユーザー unpackerr として実行されます"
+
+[ko-kr]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr는 다운로드 호스트 또는 시드박스에서 데몬으로 실행됩니다. 완료된 다운로드를 확인하고 압축을 해제하여 Lidarr, Radarr, Readarr 및 Sonarr가 가져올 수 있도록 합니다. 활동 대기열에 RAR 파일이 멈춰 있는 문제가 있다면 이것이 해결책입니다."
+release_note = "소스에서 패키징된 unpackerr v0.14.5 포함"
+important = "애플리케이션 사용자 unpackerr로 실행됩니다"
+
+[pl-pl]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr działa jako demon na hoście pobierania lub seedboxie. Sprawdza ukończone pobierania i rozpakowuje je, aby Lidarr, Radarr, Readarr i Sonarr mogły je zaimportować. Jeśli Twoim problemem są pliki RAR utykające w kolejce aktywności, to jest rozwiązanie."
+release_note = "Zawiera unpackerr v0.14.5 spakowany ze źródeł"
+important = "Działa jako użytkownik aplikacji unpackerr-okm"
+
+[pt-pt]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "O Unpackerr é executado como um daemon no seu anfitrião de transferências ou seedbox. Verifica as transferências concluídas e extrai-as para que o Lidarr, Radarr, Readarr e Sonarr as possam importar. Se o seu problema são ficheiros RAR bloqueados na fila de atividade, esta é a solução."
+release_note = "Inclui o unpackerr v0.14.5 empacotado a partir do código-fonte"
+important = "Executa como o utilizador da aplicação unpackerr-okm"
+
+[ru-ru]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr работает как демон на вашем сервере загрузок или сидбоксе. Он проверяет завершенные загрузки и распаковывает их, чтобы Lidarr, Radarr, Readarr и Sonarr могли их импортировать. Если файлы RAR застревают в очереди активности, это ваше решение."
+release_note = "Включает unpackerr v0.14.5, собранный из исходного кода"
+important = "Запускается от имени пользователя приложения unpackerr-okm"
+
+[tr-tr]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr, indirme ana bilgisayarınızda veya seedbox'ınızda bir arka plan programı olarak çalışır. Tamamlanan indirmeleri kontrol eder ve Lidarr, Radarr, Readarr ve Sonarr'ın içe aktarabilmesi için bunları ayıklar. Sorununuz etkinlik kuyruğunda takılı kalan RAR dosyalarıysa, çözümünüz budur."
+release_note = "Kaynaktan paketlenmiş unpackerr v0.14.5 sürümünü içerir"
+important = "unpackerr uygulama kullanıcısı olarak çalışır"
+
+[zh-cn]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr 作为守护进程运行在您的下载主机或 Seedbox 上。它会检查已完成的下载并自动解压，以便 Lidarr、Radarr、Readarr 和 Sonarr 导入。如果您的活动队列中经常有 RAR 文件卡住，这就是您的解决方案。"
+release_note = "内置从源码打包的 unpackerr v0.14.5"
+important = "以应用用户 unpackerr 身份运行"
+
+[zh-hk]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr 作為守護進程運行在您的下載主機或 Seedbox 上。它會檢查已完成的下載並自動解壓，以便 Lidarr、Radarr、Readarr 和 Sonarr 匯入。如果您的活動佇列中經常有 RAR 檔案卡住，這就是您的解決方案。"
+release_note = "內置從原始碼打包的 unpackerr v0.14.5"
+important = "以應用程式使用者 unpackerr 身份執行"
+
+[cs-cz]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr běží jako démon na vašem stahovacím hostiteli nebo seedboxu. Kontroluje dokončená stahování a rozbaluje je, aby je aplikace Lidarr, Radarr, Readarr a Sonarr mohly importovat. Pokud se vám ve frontě aktivit zasekávají soubory RAR, toto je vaše řešení."
+release_note = "Obsahuje unpackerr v0.14.5 sestavený ze zdrojového kódu"
+important = "Běží jako aplikační uživatel unpackerr-okm"
+
+[da-dk]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr kører som en dæmon på din downloadvært eller seedbox. Den tjekker for færdige downloads og udpakker dem, så Lidarr, Radarr, Readarr og Sonarr kan importere dem. Hvis dit problem er RAR-filer, der sidder fast i din aktivitetskø, er dette løsningen."
+release_note = "Indeholder unpackerr v0.14.5 pakket fra kildekode"
+important = "Kører som applikationsbrugeren unpackerr-okm"
+
+[nl-nl]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr draait als een daemon op je downloadhost of seedbox. Het controleert op voltooide downloads en pakt ze uit zodat Lidarr, Radarr, Readarr en Sonarr ze kunnen importeren. Als RAR-bestanden vastlopen in je activiteitenwachtrij, dan is dit jouw oplossing."
+release_note = "Bevat unpackerr v0.14.5 verpakt vanuit broncode"
+important = "Draait als applicatiegebruiker unpackerr-okm"
+
+[nb-no]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr kjører som en daemon på nedlastingsverten eller seedboxen din. Den sjekker etter fullførte nedlastinger og pakker dem ut slik at Lidarr, Radarr, Readarr og Sonarr kan importere dem. Hvis problemet ditt er RAR-filer som setter seg fast i aktivitetskøen, er dette løsningen."
+release_note = "Inkluderer unpackerr v0.14.5 pakket fra kildekode"
+important = "Kjører som applikasjonsbrukeren unpackerr-okm"
+
+[sv-se]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr körs som en daemon på din nedladdningsvärd eller seedbox. Den kontrollerar slutförda nedladdningar och packar upp dem så att Lidarr, Radarr, Readarr och Sonarr kan importera dem. Om ditt problem är RAR-filer som fastnar i aktivitetskön är detta din lösning."
+release_note = "Innehåller unpackerr v0.14.5 paketerad från källkod"
+important = "Körs som applikationsanvändaren unpackerr-okm"
+
+[el-gr]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Το Unpackerr εκτελείται ως δαίμονας στον διακομιστή λήψεων ή το seedbox σας. Ελέγχει για ολοκληρωμένες λήψεις και τις αποσυμπιέζει ώστε τα Lidarr, Radarr, Readarr και Sonarr να μπορούν να τις εισαγάγουν. Αν το πρόβλημά σας είναι αρχεία RAR που κολλάνε στην ουρά δραστηριότητας, αυτή είναι η λύση σας."
+release_note = "Περιλαμβάνει το unpackerr v0.14.5 πακεταρισμένο από τον πηγαίο κώδικα"
+important = "Εκτελείται ως χρήστης εφαρμογής unpackerr-okm"
+
+[ro-ro]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr rulează ca un daemon pe gazda de descărcare sau pe seedbox. Verifică descărcările finalizate și le extrage astfel încât Lidarr, Radarr, Readarr și Sonarr să le poată importa. Dacă problema ta sunt fișierele RAR blocate în coada de activitate, aceasta este soluția."
+release_note = "Include unpackerr v0.14.5 împachetat din codul sursă"
+important = "Rulează ca utilizatorul de aplicație unpackerr-okm"
+
+[th-th]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr ทำงานเป็นดีมอนบนโฮสต์ดาวน์โหลดหรือ seedbox ของคุณ โดยจะตรวจสอบการดาวน์โหลดที่เสร็จสมบูรณ์และแตกไฟล์เพื่อให้ Lidarr, Radarr, Readarr และ Sonarr สามารถนำเข้าได้ หากปัญหาของคุณคือไฟล์ RAR ค้างอยู่ในคิวกิจกรรม นี่คือทางออกของคุณ"
+release_note = "รวม unpackerr v0.14.5 ที่แพ็กจากซอร์สโค้ด"
+important = "ทำงานในฐานะผู้ใช้แอปพลิเคชัน unpackerr-okm"
+
+[vi-vn]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr chạy dưới dạng trình nền trên máy chủ tải xuống hoặc seedbox của bạn. Nó kiểm tra các tệp đã tải xuống hoàn tất và giải nén chúng để Lidarr, Radarr, Readarr và Sonarr có thể nhập. Nếu vấn đề của bạn là các tệp RAR bị kẹt trong hàng đợi hoạt động, thì đây chính là giải pháp."
+release_note = "Đóng gói kèm unpackerr v0.14.5 biên dịch từ mã nguồn"
+important = "Chạy dưới quyền người dùng ứng dụng unpackerr-okm"
+
+[id-id]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr berjalan sebagai daemon di host unduhan atau seedbox Anda. Aplikasi ini memeriksa unduhan yang telah selesai dan mengekstraknya agar Lidarr, Radarr, Readarr, dan Sonarr dapat mengimpornya. Jika masalah Anda adalah file RAR yang macet di antrean aktivitas, inilah solusinya."
+release_note = "Menyertakan unpackerr v0.14.5 yang dikemas dari kode sumber"
+important = "Berjalan sebagai pengguna aplikasi unpackerr-okm"
+
+[ar-sa]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "يعمل Unpackerr كخدمة خلفية على مضيف التنزيل أو صندوق البذور (seedbox) الخاص بك. يتحقق من التنزيلات المكتملة ويستخرجها حتى تتمكن تطبيقات Lidarr وRadarr وReadarr وSonarr من استيرادها. إذا كانت مشكلتك هي توقف ملفات RAR في قائمة انتظار النشاط، فهذا هو الحل."
+release_note = "يتضمن حزمة unpackerr v0.14.5 المجمعة من الكود المصدري"
+important = "يعمل كمستخدم التطبيق unpackerr-okm"
+
+[he-il]
+name = "Unpackerr"
+auth = "Unpackerr"
+descript = "Unpackerr פועל כשירות רקע (daemon) בשרת ההורדות או ה-seedbox שלך. הוא בודק הורדות שהושלמו ומחלץ אותן כדי ש-Lidarr, Radarr, Readarr ו-Sonarr יוכלו לייבא אותן. אם הבעיה שלך היא קובצי RAR שנתקעים בתור הפעילות, זהו הפתרון עבורך."
+release_note = "כולל את unpackerr v0.14.5 שנארז מקוד המקור"
+important = "פועל כמשתמש היישום unpackerr-okm"
